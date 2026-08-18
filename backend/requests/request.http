@@ -1,0 +1,10 @@
+# USANDO CLIENTE DE REQUEST "REST CLIENT"
+
+# HEALTCH CHECK
+GET http://localhost:3000/api/health
+
+# CADASTRAR USUÁRIOS
+POST http://localhost:3000/api/users
+
+# LISTAR USUÁRIOS
+GET http://localhost:3000/api/users
