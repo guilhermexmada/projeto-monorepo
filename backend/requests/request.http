@@ -1,10 +1,32 @@
 # USANDO CLIENTE DE REQUEST "REST CLIENT"
 
-# HEALTCH CHECK
+### HEALTCH CHECK
 GET http://localhost:3000/api/health
 
-# CADASTRAR USUÁRIOS
+### CADASTRAR USUÁRIOS
 POST http://localhost:3000/api/users
 
-# LISTAR USUÁRIOS
+### LISTAR USUÁRIOS
 GET http://localhost:3000/api/users
+Content-Type: application/json
+
+{
+    "nome":"Mariana Souza",
+    "email":"mariana.souza@email.com",
+    "senha_hash": "senhaForte123"
+}
+
+### BUSCA 1 USUÁRIO
+GET http://localhost:3000/api/users/1
+
+### ATUALIZA USUÁRIO
+PUT http://localhost:3000/api/users/1
+Content-Type: application/json
+
+{
+    "nome":"Mariana Souza Silva",
+    "email": "mariana.silva@email.com"
+}
+
+### DELETA USUÁRIO
+DELETE http://localhost:3000/api/users/1
